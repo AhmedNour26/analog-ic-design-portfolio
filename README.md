@@ -1,5 +1,9 @@
 # CMOS analog design | Eleven simulation labs
 
+[Browse all 11 reports](#lab-index) · [Folded-cascode OTA report](labs/11-folded-cascode-ota/report.pdf) · [Settling calculation](settling.py)
+
+![Closed-loop transient analysis](labs/11-folded-cascode-ota/figure.jpg)
+
 ## Why did an amplifier with 70.52° phase margin miss its settling target?
 
 In Lab 11, I simulated a fully differential folded-cascode operational transconductance amplifier (OTA). The differential loop met its phase margin goal. A separate transient simulation showed the output needed **165.28 ns** to settle within 1% after a 100 mV differential step. The specification allowed **100 ns**.
@@ -38,14 +42,18 @@ Full input common-mode range, supply current, area and performance across proces
 
 | Lab | Circuit or method | Design question |
 | --- | --- | --- |
-| 01 | RC low-pass filter and MOS DC curves | How do frequency and bias change the response? |
-| 02 | Common-source amplifier | How does the bias point affect voltage gain? |
-| 03 | Cascode amplifier | How much headroom does higher output resistance cost? |
-| 04 | Common-drain stage | How does frequency affect the follower response? |
-| 05 | Simple and low-compliance cascode mirrors | How low can the output voltage go while maintaining current? |
-| 06 | Differential amplifier | How does the pair respond to differential excitation? |
-| 07 | Five-transistor OTA | How can gm/ID guide device sizing? |
-| 08 | Capacitive feedback | How do feedback and loop stability affect closed-loop gain? |
-| 09 | Two-stage OTA | How does Miller compensation shape the frequency response? |
-| 10 | RC filter and OTA noise | How does the noise spectrum contribute to integrated noise? |
-| 11 | Fully differential folded-cascode OTA | Can the circuit meet stability and settling requirements together? |
+| 01 | [RC low-pass filter and MOS DC curves](labs/01-rc-mos/) · [PDF](labs/01-rc-mos/report.pdf) | How do frequency and bias change the response? |
+| 02 | [Common-source amplifier](labs/02-common-source/) · [PDF](labs/02-common-source/report.pdf) | How does the bias point affect voltage gain? |
+| 03 | [Cascode amplifier](labs/03-cascode/) · [PDF](labs/03-cascode/report.pdf) | How much headroom does higher output resistance cost? |
+| 04 | [Common-drain stage](labs/04-common-drain/) · [PDF](labs/04-common-drain/report.pdf) | How does frequency affect the follower response? |
+| 05 | [Simple and low-compliance cascode mirrors](labs/05-current-mirrors/) · [PDF](labs/05-current-mirrors/report.pdf) | How low can the output voltage go while maintaining current? |
+| 06 | [Differential amplifier](labs/06-differential-pair/) · [PDF](labs/06-differential-pair/report.pdf) | How does the pair respond to differential excitation? |
+| 07 | [Five-transistor OTA](labs/07-five-transistor-ota/) · [PDF](labs/07-five-transistor-ota/report.pdf) | How can gm/ID guide device sizing? |
+| 08 | [Capacitive feedback](labs/08-feedback/) · [PDF](labs/08-feedback/report.pdf) | How do feedback and loop stability affect closed-loop gain? |
+| 09 | [Two-stage OTA](labs/09-miller-ota/) · [PDF](labs/09-miller-ota/report.pdf) | How does Miller compensation shape the frequency response? |
+| 10 | [RC filter and OTA noise](labs/10-noise/) · [PDF](labs/10-noise/report.pdf) | How does the noise spectrum contribute to integrated noise? |
+| 11 | [Fully differential folded-cascode OTA](labs/11-folded-cascode-ota/) · [PDF](labs/11-folded-cascode-ota/report.pdf) | Can the circuit meet stability and settling requirements together? |
+
+## Attribution
+
+Reports by Ahmed Nour. The MIT license covers original work in this repository. Third-party tool interfaces, marks and process technology remain with their respective owners.
